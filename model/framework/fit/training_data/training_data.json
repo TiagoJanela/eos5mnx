@@ -19,7 +19,7 @@
       "n_compounds": 10000000,
       "reason_code": "commercial",
       "reason": "The authors did not release their subset, and Enamine's terms do not allow copies of REAL data.",
-      "evidence": "https://github.com/ersilia-os/eos5mnx model/framework/code/sand_predict.py; https://github.com/pfizer-opensource/SAND README + releases; paper summary https://lacuna.tiptreesystems.com/work/learning-compressed-shape-aware-molecular-representations-for-virtual-screening/wrk_b75812984eead3937eb639b4dbaa583c (openreview.net/forum?id=pB6WAdnRDR blocked by verification); https://enamine.net/terms-of-use",
+      "evidence": "https://github.com/ersilia-os/eos5mnx model/framework/code/sand_predict.py; https://github.com/pfizer-opensource/SAND README + releases; paper, sections 4.1 and 4.2: https://proceedings.mlr.press/v306/winter26a.html; https://enamine.net/terms-of-use",
       "confidence": "medium",
       "note": "Labels are ROSHAMBO2 shape-alignment scores computed for pairs. The October record gives two reasons, training subset not released and Enamine terms forbid redistribution; commercial is kept. ChEMBL was the external test set, not training data."
     }
